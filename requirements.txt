@@ -1,0 +1,11 @@
+
+torch
+transformers
+datasets
+unsloth
+trl
+peft
+accelerate
+bitsandbytes
+pandas
+matplotlib

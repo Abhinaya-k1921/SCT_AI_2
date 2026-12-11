@@ -1,0 +1,14 @@
+{
+    "project": "SQLForge AI",
+    "task": "SQL-to-Text",
+    "base_model": "Qwen3-4B",
+    "fine_tuning": "Unsloth QLoRA",
+    "gpu": "Tesla T4",
+    "training_examples": 6300,
+    "validation_examples": 700,
+    "training_steps": 100,
+    "final_training_loss": 0.482975,
+    "test_sql": "SELECT name FROM head WHERE age > 56",
+    "generated_explanation": "What are the names of the heads older than 56?",
+    "status": "Completed"
+}
